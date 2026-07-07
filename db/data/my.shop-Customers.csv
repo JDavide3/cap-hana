@@ -1,0 +1,11 @@
+ID;firstName;lastName;email;city
+aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa;Marco;Bianchi;marco@test.it;Milano
+bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb;Anna;Rossi;anna@test.it;Roma
+cccccccc-cccc-cccc-cccc-cccccccccccc;Luca;Verdi;luca@test.it;Torino
+dddddddd-dddd-dddd-dddd-dddddddddddd;Sara;Neri;sara@test.it;Napoli
+eeeeeeee-eeee-eeee-eeee-eeeeeeeeeeee;Paolo;Gialli;paolo@test.it;Bologna
+ffffffff-ffff-ffff-ffff-ffffffffffff;Giulia;Ferrari;giulia@test.it;Firenze
+11111111-aaaa-bbbb-cccc-111111111111;Stefano;Conti;stefano@test.it;Venezia
+22222222-aaaa-bbbb-cccc-222222222222;Elena;Moretti;elena@test.it;Palermo
+33333333-aaaa-bbbb-cccc-333333333333;Alberto;Greco;alberto@test.it;Genova
+44444444-aaaa-bbbb-cccc-444444444444;Marta;Romano;marta@test.it;Bari
