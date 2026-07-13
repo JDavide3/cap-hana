@@ -37,11 +37,8 @@ context my.shop {
         customer    : Association to Customers;
         agent       : Association to Agents;
         product     : Association to Products;
-
         quantity    : Integer default 1;
-
         totalAmount : Decimal(15, 2);
-
         status      : String enum {
             NEW;
             APPROVED;

@@ -1,0 +1,15 @@
+### GET Products
+GET http://localhost:4004/odata/v4/shop/Products
+
+### GET Orders
+GET http://localhost:4004/odata/v4/shop/Orders
+
+### Insert Order
+POST http://localhost:4004/odata/v4/shop/Orders
+Content-Type: application/json
+
+{
+    "product_ID": "88888888-8888-8888-8888-888888888888",
+    "customer_ID": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+    "quantity": 4
+}
